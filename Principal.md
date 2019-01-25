@@ -4,6 +4,6 @@ Bienvenido a la wiki de PythonClassBook
 
 1. [Primeros pasos en Python](https://pythonclassroom.github.io/Introduccion.html)
 
-   a. Tarea 1
+   a. [Tarea 1](https://github.com/PythonClassRoom/PythonClassBook/wiki/Tarea-1)
 2. [Estructuras y Tipos de datos básicos](https://github.com/PythonClassRoom/PythonClassBook/wiki/Estructuras-y-Tipos-de-datos-b%C3%A1sicos)
 3. [Control de flujo](https://github.com/PythonClassRoom/PythonClassBook/wiki/Control-de-flujo)
