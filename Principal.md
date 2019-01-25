@@ -1,5 +1,6 @@
 Bienvenido a la wiki de PythonClassBook
 
+[Referencias](https://github.com/PythonClassRoom/PythonClassBook/wiki/Referencias)
 
 1. [Primeros pasos en Python](https://pythonclassroom.github.io/Introduccion.html)
 2. [Estructuras y Tipos de datos básicos](https://github.com/PythonClassRoom/PythonClassBook/wiki/Estructuras-y-Tipos-de-datos-b%C3%A1sicos)
