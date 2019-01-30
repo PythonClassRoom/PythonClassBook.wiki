@@ -8,4 +8,7 @@ Bienvenido a la wiki de PythonClassBook
 
    a. [Tarea 1](https://github.com/PythonClassRoom/PythonClassBook/wiki/Tarea-1)
 2. [Estructuras y Tipos de datos básicos](https://github.com/PythonClassRoom/PythonClassBook/wiki/Estructuras-y-Tipos-de-datos-b%C3%A1sicos)
+
+    a.  [Tarea 2](https://github.com/PythonClassRoom/PythonClassBook/wiki/Tarea_2)
+
 3. [Control de flujo](https://github.com/PythonClassRoom/PythonClassBook/wiki/Control-de-flujo)
