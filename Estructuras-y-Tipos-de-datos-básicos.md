@@ -33,3 +33,7 @@
 ### Mediante método all() y comprensión
 `In [1]: all(x in {'a', 'b', 'c'} for x in ['a', 'b'])`
 `Out[1]: True`
+
+### Mediante conjuntos por medio de {}
+`In [1]: {'a', 'b'}.issubset({'a', 'b', 'c'})`
+`Out[1]: True`
