@@ -26,6 +26,14 @@ Permite centrar el texto dentro de un tamaño, permite usar un padding char para
 `'***********mensaje, esto es un mensaje************'`
 
 1. count
+
+Permite contar el número de ocurrencias de un carater en especifico
+
+`'mensaje, esto es un mensaje'.count('a')`
+
+`2`
+
+
 1. decode
 1. encode
 1. endswith
