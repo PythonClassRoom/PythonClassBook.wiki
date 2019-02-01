@@ -18,6 +18,12 @@ Permite cambiar a mayúscula la primera letra de la cadena.
 
 `'Mensaje, esto es un mensaje'`
 1. center
+
+Permite centrar el texto dentro de un tamaño, permite usar un padding char para rellenar con algún caracter.
+`'mensaje, esto es un mensaje'.center(50, '*')`
+
+`'***********mensaje, esto es un mensaje************'`
+
 1. count
 1. decode
 1. encode
