@@ -33,6 +33,11 @@ Permite contar el número de ocurrencias de un carater en especifico
 
 `2`
 
+Adicionalmente permite definir los límites inferior y superior para hacer las busquedas.
+
+` 'mensaje, esto es un mensaje'.count('e', 4, 10)`
+
+`2`
 
 1. decode
 1. encode
