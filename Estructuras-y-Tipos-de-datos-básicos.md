@@ -29,3 +29,7 @@
 
 `In [2]: set(l).issuperset(set(['a','b']))`
 `Out[2]: True`
+
+### Mediante método all() y comprensión
+`In [1]: all(x in {'a', 'b', 'c'} for x in ['a', 'b'])`
+`Out[1]: True`
