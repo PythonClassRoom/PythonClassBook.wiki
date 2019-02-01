@@ -48,8 +48,11 @@
 `In [3]: v2 = sorted(v2)`
 
 `In [4]: def is_subseq(v2, v1):`
+
    `...:     """Comprueba si v2 es una subsecuencia de v1."""`
+
    `...:     it = iter(v1)`
+
    `...:     return all(c in it for c in v2)`
 
 `In [5]: is_subseq(v2, v1)`
