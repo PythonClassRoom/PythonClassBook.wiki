@@ -25,7 +25,7 @@
 `Out[2]: True`
 
 ### Mediante comprobación de superconjunto
-In [1]: l = ['a', 'b', 'c']
+`In [1]: l = ['a', 'b', 'c']`
 
-In [2]: set(l).issuperset(set(['a','b']))
-Out[2]: True
+`In [2]: set(l).issuperset(set(['a','b']))`
+`Out[2]: True`
