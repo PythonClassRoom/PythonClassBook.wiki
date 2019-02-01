@@ -19,3 +19,7 @@
 
 `In [3]: all(x in l for x in ['a', 'x'])`
 `Out[3]: False`
+
+### Mediante comprobación de subconjunto
+`In [1]: set(['a', 'b']).issubset(['a', 'b', 'c'])`
+`Out[2]: True`
