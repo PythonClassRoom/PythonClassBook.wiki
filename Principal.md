@@ -6,6 +6,8 @@ Bienvenido a la wiki de PythonClassBook
 
 [Buenas prácticas de Programación en Python](https://pythonscouts.cubava.cu/2018/01/09/buenas-practicas-de-programacion-en-python/)
 
+[PEP 8 -- Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/)
+
 [Referencias](https://github.com/PythonClassRoom/PythonClassBook/wiki/Referencias)
 
 1. [Primeros pasos en Python](https://pythonclassroom.github.io/Introduccion.html)
