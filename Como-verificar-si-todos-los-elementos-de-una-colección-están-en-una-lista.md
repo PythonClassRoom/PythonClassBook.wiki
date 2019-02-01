@@ -1,0 +1,36 @@
+## Como verificar si todos los elementos de una colección están en una lista
+### Aproximación mediante sets
+`In [1]: l = ['a', 'b', 'c']`
+
+`In [2]: set(['a', 'b']) <= set(l)`
+`Out[2]: True`
+
+`In [3]: set(['a', 'x']) <= set(l)`
+`Out[3]: False`
+
+### Mediante método all() y comprensión
+`In [1]: l = ['a', 'b', 'c']`
+
+`In [2]: all(x in l for x in ['a', 'b'])`
+`Out[2]: True`
+
+`In [3]: all(x in l for x in ['a', 'x'])`
+`Out[3]: False`
+
+### Mediante comprobación de subconjunto
+`In [1]: set(['a', 'b']).issubset(['a', 'b', 'c'])`
+`Out[2]: True`
+
+### Mediante comprobación de superconjunto
+`In [1]: l = ['a', 'b', 'c']`
+
+`In [2]: set(l).issuperset(set(['a','b']))`
+`Out[2]: True`
+
+### Mediante método all() y comprensión
+`In [1]: all(x in {'a', 'b', 'c'} for x in ['a', 'b'])`
+`Out[1]: True`
+
+### Mediante conjuntos por medio de {}
+`In [1]: {'a', 'b'}.issubset({'a', 'b', 'c'})`
+`Out[1]: True`
