@@ -40,7 +40,7 @@
 
 
 # Como verficar si una lista es una subsecuencia dentro de otra lista
-`In [1]: v1 = ['s', 'h', 'e', 'e', 'p']`
+In [1]: `v1 = ['s', 'h', 'e', 'e', 'p']`
 
          `v2 = ['s', 's', 'h']`
 
