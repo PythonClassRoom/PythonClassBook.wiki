@@ -23,3 +23,9 @@
 ### Mediante comprobación de subconjunto
 `In [1]: set(['a', 'b']).issubset(['a', 'b', 'c'])`
 `Out[2]: True`
+
+### Mediante comprobación de superconjunto
+In [1]: l = ['a', 'b', 'c']
+
+In [2]: set(l).issuperset(set(['a','b']))
+Out[2]: True
