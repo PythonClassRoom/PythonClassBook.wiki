@@ -4,6 +4,8 @@ Bienvenido a la wiki de PythonClassBook
 
 [Recomendaciones y demas detalles](https://github.com/PythonClassRoom/PythonClassBook/issues)
 
+[Buenas prácticas de Programación en Python](https://pythonscouts.cubava.cu/2018/01/09/buenas-practicas-de-programacion-en-python/)
+
 [Referencias](https://github.com/PythonClassRoom/PythonClassBook/wiki/Referencias)
 
 1. [Primeros pasos en Python](https://pythonclassroom.github.io/Introduccion.html)
