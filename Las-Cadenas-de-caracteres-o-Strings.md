@@ -12,6 +12,11 @@ Es posible crear una variable para tener referencia o simplemente para **_almane
 Existen múltiples funciones o formas para manipular strings según el objetivo que se busca, por ejemplo:
 
 1. capitalize
+Permite cambiar a mayúscula la primera letra de la cadena.
+
+`'mensaje, esto es un mensaje'.capitalize()`
+
+`'Mensaje, esto es un mensaje'`
 1. center
 1. count
 1. decode
