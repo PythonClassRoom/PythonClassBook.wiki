@@ -2,6 +2,8 @@ Bienvenido a la wiki de PythonClassBook
 
 [Python Básico. Carta del Estudiante](https://github.com/PythonClassRoom/PythonClassBook/blob/master/PROGRAMACION%20PYTHON%20BASICO.pdf)
 
+[Recomendaciones y demas detalles](https://github.com/PythonClassRoom/PythonClassBook/issues)
+
 [Referencias](https://github.com/PythonClassRoom/PythonClassBook/wiki/Referencias)
 
 1. [Primeros pasos en Python](https://pythonclassroom.github.io/Introduccion.html)
