@@ -19,3 +19,8 @@ Una vez que se tiene la clase definida, se crea objeto utilizando la siguiente l
 
     >>>f=First():
     Constructor ejecutado
+
+Para agregar un método
+
+    def nuevo(self):
+        print('Soy nuevo')
