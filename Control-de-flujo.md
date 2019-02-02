@@ -29,3 +29,18 @@ Comparación de números:
 	if x < y:
 		print('x < y: x is {} and y is {}'.format(x, y))
 
+## Ciclos mediante while
+### Ejemplo fibonacci
+	a, b = 0, 1
+	while b < 1000:
+		print(b, end = ' ', flush = True)
+		a, b = b, a + b
+
+	print() # line ending
+
+## Ciclos mediante for
+	words = ['one', 'two', 'three', 'four', 'five']
+
+	for i in words:
+		print(i)
+
