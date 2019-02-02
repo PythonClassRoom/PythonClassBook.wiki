@@ -38,6 +38,15 @@ Comparación de números:
 
 	print() # line ending
 
+## Ciclo indefinido mediante while
+
+	secret = 'swordfish'
+	pw = ''
+
+	while pw != secret:
+		pw = input("What's the secret word? ")
+
+
 ## Ciclos mediante for
 	words = ['one', 'two', 'three', 'four', 'five']
 
