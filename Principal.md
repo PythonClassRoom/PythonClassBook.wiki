@@ -1,5 +1,7 @@
 Bienvenido a la wiki de PythonClassBook
 
+![Based on Python Fundation guidance](https://www.python.org/static/img/python-logo.png)
+
 [Python Básico. Carta del Estudiante](https://github.com/PythonClassRoom/PythonClassBook/blob/master/PROGRAMACION%20PYTHON%20BASICO.pdf)
 
 [Recomendaciones y demas detalles](https://github.com/PythonClassRoom/PythonClassBook/issues)
