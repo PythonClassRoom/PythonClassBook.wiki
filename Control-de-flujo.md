@@ -53,3 +53,10 @@ Comparación de números:
 	for i in words:
 		print(i)
 
+### Ciclo for contra una tupla
+
+	animals = ( 'bear', 'bunny', 'dog', 'cat', 'velociraptor' )
+
+	for pet in animals:
+		print(pet)
+
