@@ -26,6 +26,7 @@ Para agregar un método
         print('Soy nuevo')
 
 #Ejemplo de instanciación de objeto
+
 	class Duck:
 		def quack(self):
 			print('Quaaack!')
