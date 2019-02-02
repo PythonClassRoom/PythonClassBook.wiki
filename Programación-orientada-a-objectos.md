@@ -24,3 +24,19 @@ Para agregar un método
 
     def nuevo(self):
         print('Soy nuevo')
+
+#Ejemplo de instanciación de objeto
+	class Duck:
+		def quack(self):
+			print('Quaaack!')
+
+		def walk(self):
+			print('Walks like a duck.')
+
+	def main():
+		donald = Duck()
+		donald.quack()
+		donald.walk()
+
+	if __name__ == '__main__': main()
+
