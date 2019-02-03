@@ -15,7 +15,7 @@ Funcionamiento sugerido
 * ¡Imposible!
 
 
-1. Escriba un programa que permita crear una lista de palabras y que, a continuación, pida una palabra y diga cuántas veces aparece esa palabra en la lista.
+2. Escriba un programa que permita crear una lista de palabras y que, a continuación, pida una palabra y diga cuántas veces aparece esa palabra en la lista.
 
 * Dígame cuántas palabras tiene la lista: 4
 * Dígame la palabra 1: Carmen
@@ -43,8 +43,7 @@ Funcionamiento sugerido
 * La palabra 'David' no aparece en la lista.
 
 
-
-1. Escriba un programa que permita crear una lista de palabras y que, a continuación, pida dos palabras y sustituya la primera por la segunda en la lista.
+3. Escriba un programa que permita crear una lista de palabras y que, a continuación, pida dos palabras y sustituya la primera por la segunda en la lista.
 
 * Dígame cuántas palabras tiene la lista: 4
 * Dígame la palabra 1: Alberto
@@ -58,7 +57,7 @@ Funcionamiento sugerido
 
 
 
-1. Escriba un programa que permita crear una lista de palabras y que, a continuación, pida una palabra y elimine esa palabra de la lista.
+4. Escriba un programa que permita crear una lista de palabras y que, a continuación, pida una palabra y elimine esa palabra de la lista.
 
 * Dígame cuántas palabras tiene la lista: 4
 * Dígame la palabra 1: Alberto
@@ -70,7 +69,7 @@ Funcionamiento sugerido
 * La lista es ahora: ['Alberto', 'Benito']
 
 
-1. Escriba un programa que permita crear dos listas de palabras y que, a continuación, elimine de la primera lista los nombres de la segunda lista.
+5. Escriba un programa que permita crear dos listas de palabras y que, a continuación, elimine de la primera lista los nombres de la segunda lista.
 
 * Dígame cuántas palabras tiene la lista: 5
 * Dígame la palabra 1: Carmen
@@ -88,7 +87,7 @@ Funcionamiento sugerido
 
 
 
-1. Escriba un programa que permita crear una lista de palabras y que, a continuación, cree una segunda lista igual a la primera, pero al revés (no se trata de escribir la lista al revés, sino de crear una lista distinta).
+6. Escriba un programa que permita crear una lista de palabras y que, a continuación, cree una segunda lista igual a la primera, pero al revés (no se trata de escribir la lista al revés, sino de crear una lista distinta).
 
 * Dígame cuántas palabras tiene la lista: 4
 * Dígame la palabra 1: Alberto
@@ -99,7 +98,7 @@ Funcionamiento sugerido
 * La lista inversa es: ['Daniel', 'Benito', 'Carmen', 'Alberto']
 
 
-1. Escriba un programa que permita crear una lista de palabras y que, a continuación, elimine los elementos repetidos (dejando únicamente el primero de los elementos repetidos).
+7. Escriba un programa que permita crear una lista de palabras y que, a continuación, elimine los elementos repetidos (dejando únicamente el primero de los elementos repetidos).
 
 * Dígame cuántas palabras tiene la lista: 4
 * Dígame la palabra 1: Alberto
@@ -110,7 +109,7 @@ Funcionamiento sugerido
 * La lista sin repeticiones es: ['Alberto', 'Carmen', 'Benito']
 
 
-1. Escriba un programa que permita crear dos listas de palabras y que, a continuación, escriba las siguientes listas (en las que no debe haber repeticiones):
+8. Escriba un programa que permita crear dos listas de palabras y que, a continuación, escriba las siguientes listas (en las que no debe haber repeticiones):
 
 Lista de palabras que aparecen en las dos listas.
 Lista de palabras que aparecen en la primera lista, pero no en la segunda.
