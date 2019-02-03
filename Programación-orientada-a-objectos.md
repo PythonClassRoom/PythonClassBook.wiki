@@ -38,7 +38,9 @@ En este ejemplo se defina una clase que llamamos Duck 'pato', a dicho pato se le
 			print('Walks like a duck.')
 
 	def main():
+                # Nace un pato llamado donald
 		donald = Duck()
+                # Donald dice quack y camina
 		donald.quack()
 		donald.walk()
 
