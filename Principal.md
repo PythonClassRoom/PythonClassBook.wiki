@@ -4,7 +4,7 @@ Bienvenido a la wiki de PythonClassBook
 
 [Python Básico. Carta del Estudiante](https://github.com/PythonClassRoom/PythonClassBook/blob/master/PROGRAMACION%20PYTHON%20BASICO.pdf)
 
-[Comentarios del curso -anómino-](https://goo.gl/forms/TykGwB880bY3y4zJ2)
+[Comentarios del curso -anónino-](https://goo.gl/forms/TykGwB880bY3y4zJ2)
 
 [Recomendaciones y demas detalles](https://github.com/PythonClassRoom/PythonClassBook/issues)
 
