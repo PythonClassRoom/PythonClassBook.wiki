@@ -25,7 +25,10 @@ Para agregar un método
     def nuevo(self):
         print('Soy nuevo')
 
-#Ejemplo de instanciación de objeto
+# Ejemplo de instanciación de objeto
+
+En este ejemplo se defina una clase que llamamos Duck 'pato', a dicho pato se le puede definir 2 acciones o funciones -métodos- que puede realizar cualquier pato tales como: decir quak o caminar -walk-
+
 
 	class Duck:
 		def quack(self):
@@ -40,4 +43,6 @@ Para agregar un método
 		donald.walk()
 
 	if __name__ == '__main__': main()
+
+Al final, puede crearse una instancia de pato llamado donald. Para que donald pueda decir quack y caminar.
 
