@@ -21,6 +21,8 @@ Bienvenido a la wiki de PythonClassBook
 
     a.  [Tarea 2](https://github.com/PythonClassRoom/PythonClassBook/wiki/Tarea_2)
 
+    b.  [Tarea 3 Listas](https://github.com/PythonClassRoom/PythonClassBook/wiki/Tarea-3-Listas)
+
 3. [Control de flujo](https://github.com/PythonClassRoom/PythonClassBook/wiki/Control-de-flujo)
 1. [Programación orientado a objetos](https://github.com/PythonClassRoom/PythonClassBook/wiki/Programaci%C3%B3n-orientada-a-objectos)
 
