@@ -26,4 +26,6 @@ Bienvenido a la wiki de PythonClassBook
 3. [Control de flujo](https://github.com/PythonClassRoom/PythonClassBook/wiki/Control-de-flujo)
 1. [Programación orientado a objetos](https://github.com/PythonClassRoom/PythonClassBook/wiki/Programaci%C3%B3n-orientada-a-objectos)
 
+    a. [Tarea 3 Calculadora](https://github.com/PythonClassRoom/PythonClassBook/wiki/Tarea-3-Calculadora)
+
 1. [Funciones](https://github.com/PythonClassRoom/PythonClassBook/wiki/Funciones)
