@@ -16,7 +16,7 @@ Bienvenido a la wiki de PythonClassBook
 
 [Propuesta de proyecto](https://goo.gl/forms/ftR8ncOcUBVZvj452)
 
-1. [Bibliotecas interesantes](https://github.com/PythonClassRoom/PythonClassBook/wiki/Bibliotecas-interesantes)
+[Bibliotecas interesantes](https://github.com/PythonClassRoom/PythonClassBook/wiki/Bibliotecas-interesantes)
 
 1. [Primeros pasos en Python](https://pythonclassroom.github.io/Introduccion.html)
 
