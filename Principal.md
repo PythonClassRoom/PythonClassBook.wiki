@@ -33,3 +33,5 @@ Bienvenido a la wiki de PythonClassBook
     b. [Tarea 3 Calculadora](https://github.com/PythonClassRoom/PythonClassBook/wiki/Tarea-3-Calculadora)
 
 1. [Funciones](https://github.com/PythonClassRoom/PythonClassBook/wiki/Funciones)
+
+    a. [Decorador](https://github.com/PythonClassRoom/PythonClassBook/wiki/Decorador)
