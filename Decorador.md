@@ -34,6 +34,7 @@ def big_sum():
     print(f'Big sum: {sum(num_list)}')
 ```
 
+Llamamos a la función big_sum, antes de su ejecución se toman muestras del tiempo del sistema a su vez en el momento de finalización. El resultante es permitir medir el tiempo de ejecución de la función.
 
 ```python
 big_sum()
