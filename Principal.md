@@ -14,6 +14,8 @@ Bienvenido a la wiki de PythonClassBook
 
 [Referencias](https://github.com/PythonClassRoom/PythonClassBook/wiki/Referencias)
 
+[Propuesta de proyecto](https://goo.gl/forms/ftR8ncOcUBVZvj452)
+
 1. [Primeros pasos en Python](https://pythonclassroom.github.io/Introduccion.html)
 
    a. [Tarea 1](https://github.com/PythonClassRoom/PythonClassBook/wiki/Tarea-1)
