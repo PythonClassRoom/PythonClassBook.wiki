@@ -165,7 +165,7 @@ Forzando que el resultado sea parte entera de la división pero en notación dec
 
 
 ```python
-# El modulo con el operador % para obtener el resto
+# El módulo con el operador % para obtener el resto
 7 % 3
 ```
 
