@@ -18,7 +18,7 @@ Bienvenido a la wiki de PythonClassBook
 
 [Bibliotecas interesantes](https://github.com/PythonClassRoom/PythonClassBook/wiki/Bibliotecas-interesantes)
 
-1. [Primeros pasos en Python](https://pythonclassroom.github.io/Introduccion.html)
+1. [Primeros pasos en Python](https://github.com/PythonClassRoom/PythonClassBook/wiki/Introducci%C3%B3n)
 
    a. [Tarea 1](https://github.com/PythonClassRoom/PythonClassBook/wiki/Tarea-1)
 2. [Estructuras y Tipos de datos básicos](https://github.com/PythonClassRoom/PythonClassBook/wiki/Estructuras-y-Tipos-de-datos-b%C3%A1sicos)
