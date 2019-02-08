@@ -20,6 +20,8 @@ Bienvenido a la wiki de PythonClassBook
 
 1. [Primeros pasos en Python](https://github.com/PythonClassRoom/PythonClassBook/wiki/Introducci%C3%B3n)
 
+1. [Operaciones aritmétricas](https://github.com/PythonClassRoom/PythonClassBook/wiki/Aritm%C3%A9trica)
+
    a. [Tarea 1](https://github.com/PythonClassRoom/PythonClassBook/wiki/Tarea-1)
 2. [Estructuras y Tipos de datos básicos](https://github.com/PythonClassRoom/PythonClassBook/wiki/Estructuras-y-Tipos-de-datos-b%C3%A1sicos)
 
