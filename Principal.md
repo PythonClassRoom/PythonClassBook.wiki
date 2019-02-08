@@ -24,6 +24,9 @@ Bienvenido a la wiki de PythonClassBook
 
 1. [Formateo mediante el operador %](https://github.com/PythonClassRoom/PythonClassBook/wiki/Formateo-de-Strings-mediante-el-operador-%25)
 
+
+1. [Operaciones en Strings](https://github.com/PythonClassRoom/PythonClassBook/wiki/Operaciones-en-Strings)
+
    a. [Tarea 1](https://github.com/PythonClassRoom/PythonClassBook/wiki/Tarea-1)
 2. [Estructuras y Tipos de datos básicos](https://github.com/PythonClassRoom/PythonClassBook/wiki/Estructuras-y-Tipos-de-datos-b%C3%A1sicos)
 
