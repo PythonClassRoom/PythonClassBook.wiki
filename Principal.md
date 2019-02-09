@@ -27,6 +27,9 @@ Bienvenido a la wiki de PythonClassBook
 
 1. [Operaciones en Strings](https://github.com/PythonClassRoom/PythonClassBook/wiki/Operaciones-en-Strings)
 
+
+1. [Slicing](https://github.com/PythonClassRoom/PythonClassBook/wiki/Acceso-a-fragmentos-de-elementos:-slicing)
+
    a. [Tarea 1](https://github.com/PythonClassRoom/PythonClassBook/wiki/Tarea-1)
 2. [Estructuras y Tipos de datos básicos](https://github.com/PythonClassRoom/PythonClassBook/wiki/Estructuras-y-Tipos-de-datos-b%C3%A1sicos)
 
