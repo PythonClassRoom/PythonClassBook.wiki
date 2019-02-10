@@ -44,7 +44,7 @@ sería: Se calcula individualmente cada (fuerza del motor) aleatoriamente y se a
 
 1. Vehículo ganador
 
-1. Eficienca de avance máxima por vehículo
+1. Eficiencia de avance máxima por vehículo
 
 1. Número de intentos totales (total de ciclos global)
 
