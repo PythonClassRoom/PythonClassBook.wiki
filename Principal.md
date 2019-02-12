@@ -47,5 +47,8 @@ Bienvenido a la wiki de PythonClassBook
     c. [Tarea 4 Carrera](https://github.com/PythonClassRoom/PythonClassBook/wiki/Tarea-4)
 
 1. [Funciones](https://github.com/PythonClassRoom/PythonClassBook/wiki/Funciones)
+    
+    a. [Caso de estudio. cantidad albitraria de paramétros](https://github.com/PythonClassRoom/PythonClassBook/wiki/Caso-de-estudio:-Funciones-y-cantidad-arbitraria-de-parametros)
 
-    a. [Decorador](https://github.com/PythonClassRoom/PythonClassBook/wiki/Decorador)
+
+    b. [Decorador](https://github.com/PythonClassRoom/PythonClassBook/wiki/Decorador)
