@@ -48,6 +48,8 @@ Bienvenido a la wiki de PythonClassBook
 
 1. [Funciones](https://github.com/PythonClassRoom/PythonClassBook/wiki/Funciones)
     
+    a.  [Ejemplos de funciones y unpacking de colecciones](https://github.com/PythonClassRoom/PythonClassBook/wiki/Ejemplos-de-asignaci%C3%B3n-de-par%C3%A1metros-y-desempaque)
+
     a. [Caso de estudio. cantidad albitraria de paramétros](https://github.com/PythonClassRoom/PythonClassBook/wiki/Caso-de-estudio:-Funciones-y-cantidad-arbitraria-de-parametros)
 
 
