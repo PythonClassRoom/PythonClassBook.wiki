@@ -54,3 +54,5 @@ Bienvenido a la wiki de PythonClassBook
 
 
     b. [Decorador](https://github.com/PythonClassRoom/PythonClassBook/wiki/Decorador)
+
+1. [Conjuntos y diccionarios](https://github.com/PythonClassRoom/PythonClassBook/wiki/Conjuntos-y-diccionarios)
