@@ -25,5 +25,5 @@ Operaciones:
 Consideraciones:
 
 La lista inicial de pacientes puede estar escrito en el código asi como su información.
-La implimentación puede ser abierta: puede ser que cada paciente sea creado por una clase o simplemente cada paciente sea un diccionario con toda la información solicitada.
+La implementación puede ser abierta: puede ser que cada paciente sea creado por una clase o simplemente cada paciente sea un diccionario con toda la información solicitada.
 
