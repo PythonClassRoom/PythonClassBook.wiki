@@ -45,6 +45,8 @@ Bienvenido a la wiki de PythonClassBook
     b. [Tarea 3 Calculadora](https://github.com/PythonClassRoom/PythonClassBook/wiki/Tarea-3-Calculadora)
 
     c. [Tarea 4 Carrera](https://github.com/PythonClassRoom/PythonClassBook/wiki/Tarea-4)
+     
+    d. [Use-case: Flowers and roses](https://github.com/PythonClassRoom/PythonClassBook/wiki/Python-Class:-use-case.-Flowers-and-roses.)
 
 1. [Funciones](https://github.com/PythonClassRoom/PythonClassBook/wiki/Funciones)
     
