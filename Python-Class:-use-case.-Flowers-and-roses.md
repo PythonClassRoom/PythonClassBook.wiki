@@ -92,7 +92,7 @@ class flower(misc):
         return a_flower
 ```
 
-Create a specific flower as a rose with speficilizaded logic or attributes.
+Create a specific flower as a rose with specialized logic or attributes.
 
 
 ```python
