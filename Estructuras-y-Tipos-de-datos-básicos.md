@@ -13,3 +13,5 @@
 1. [Como verificar si todos los elementos de una colección están en una lista](https://github.com/PythonClassRoom/PythonClassBook/wiki/Como-verificar-si-todos-los-elementos-de-una-colecci%C3%B3n-est%C3%A1n-en-una-lista)
 
 1. [Como verficar si una lista es una subsecuencia dentro de otra lista](https://github.com/PythonClassRoom/PythonClassBook/wiki/Como-verficar-si-una-lista-es-una-subsecuencia-dentro-de-otra-lista)
+
+1. [Tuplas](https://github.com/PythonClassRoom/PythonClassBook/wiki/Tuplas)
