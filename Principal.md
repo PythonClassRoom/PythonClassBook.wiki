@@ -60,3 +60,5 @@ Bienvenido a la wiki de PythonClassBook
 1. [Conjuntos y diccionarios](https://github.com/PythonClassRoom/PythonClassBook/wiki/Conjuntos-y-diccionarios)
 
     a. [Tarea 5. Agenda de pacientes.](https://github.com/PythonClassRoom/PythonClassBook/wiki/Tarea-5:--Directorio-de-pacientes-de-una-cl%C3%ADnica)
+
+1. [Introducción a archivos](https://github.com/PythonClassRoom/PythonClassBook/wiki/Introducci%C3%B3n-a-Archivos)
