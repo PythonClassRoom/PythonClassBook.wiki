@@ -231,3 +231,39 @@ mi_alumno
     ['Erick', 'Salas Chaverri', 'ing']
 
 
+
+## Archivos CSV
+
+Se importa el modulo de csv
+
+
+```python
+import csv
+```
+
+
+```python
+with open('archivo_csv.csv') as f:
+    reader = csv.reader(f)
+    for i in reader:
+        print(i)
+```
+
+    ['maria', 'salas', 'derecho', '22']
+    ['jose', 'lopez', 'doctor', '34']
+    ['carlos', 'arias', 'maestro', '44']
+    
+
+### escritura
+
+
+```python
+with open('otro_archivo_csv.csv', 'w') as f:
+    writer = csv.writer(f, delimiter='$')
+    empleados = [
+        ['juan', 'perez', 'medico', 21],
+        ['pepe', 'alfaro', 'abogado', 31],
+    ]
+    for i in empleados: 
+        writer.writerow(i)
+```
