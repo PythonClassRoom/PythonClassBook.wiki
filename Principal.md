@@ -61,4 +61,6 @@ Bienvenido a la wiki de PythonClassBook
 
     a. [Tarea 5. Agenda de pacientes.](https://github.com/PythonClassRoom/PythonClassBook/wiki/Tarea-5:--Directorio-de-pacientes-de-una-cl%C3%ADnica)
 
+    b. [Caso de uso: creación de un bloque de decisión: un switch](https://github.com/PythonClassRoom/PythonClassBook/wiki/Creaci%C3%B3n-de-un-bloque-de-decisiones)
+
 1. [Introducción a archivos](https://github.com/PythonClassRoom/PythonClassBook/wiki/Introducci%C3%B3n-a-Archivos)
