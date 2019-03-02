@@ -15,3 +15,5 @@
 1. [Como verficar si una lista es una subsecuencia dentro de otra lista](https://github.com/PythonClassRoom/PythonClassBook/wiki/Como-verficar-si-una-lista-es-una-subsecuencia-dentro-de-otra-lista)
 
 1. [Tuplas](https://github.com/PythonClassRoom/PythonClassBook/wiki/Tuplas)
+
+1. [NamedTuples](https://github.com/PythonClassRoom/PythonClassBook/wiki/NamedTuple)
