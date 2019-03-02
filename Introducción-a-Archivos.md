@@ -83,9 +83,10 @@ with open('data.txt', 'w') as f:
     data.txt
     
 
+Igualmente la lectura se puede hacer con la misma estrategia.
+
 ## Lectura
 
-Igualmente la lectura se puede hacer con la misma estrategia.
 
 ```python
 with open('data.txt', 'r') as f:
@@ -103,5 +104,130 @@ text
 
 
     'Hello\n'
+
+
+
+## Escritura de varias líneas
+
+
+```python
+with open('mas_datos.txt', 'a') as f:
+    f.writelines(['primera linea\n', 'segunda linea\n'])
+```
+
+
+```python
+with open('mas_datos.txt', 'r') as f:
+    text = f.read()
+    text
+```
+
+
+```python
+text
+```
+
+
+
+
+    'primera linea\nsegunda linea\nprimera linea\nsegunda linea\nprimera linea\nsegunda linea\nprimera linea\nsegunda linea\n'
+
+
+
+Para leer todas las líneas al mismo tiempo
+
+
+```python
+with open('mas_datos.txt', 'r') as f:
+    text = f.readlines()
+    text
+```
+
+
+```python
+text
+```
+
+
+
+
+    ['primera linea\n',
+     'segunda linea\n',
+     'primera linea\n',
+     'segunda linea\n',
+     'primera linea\n',
+     'segunda linea\n',
+     'primera linea\n',
+     'segunda linea\n']
+
+
+
+## Serialización
+
+Para el transporte de datos a través de una red o crear una copia exacta de un objecto.
+
+Por ejemplo se crea una clase personalizada y un objecto de la misma
+
+
+```python
+# ejemplo creación de una clase
+class Alumno:
+    def __init__(self, nombre_completo, titulo, edad):
+        self.apellidos = nombre_completo['apellidos']
+        self.nombre = nombre_completo['nombre']
+        self.titulacion = titulo
+        self.edad = edad
+        
+    def __repr__(self):
+        return repr([self.nombre, self.apellidos, self.titulacion])
+```
+
+
+```python
+nombre_completo = {'apellidos': 'Salas Chaverri', 'nombre': 'Erick'}
+alumno = Alumno(nombre_completo, 'ing', 18)
+```
+
+
+```python
+alumno
+```
+
+
+
+
+    ['Erick', 'Salas Chaverri', 'ing']
+
+
+
+Se intenta serializar para condensar dicho objecto en forma de archivo
+
+
+```python
+import pickle
+
+with open('alumno.pickle', 'wb') as f:
+    # Pickle the 'data' dictionary using the highest protocol available.
+    pickle.dump(alumno, f, pickle.HIGHEST_PROTOCOL)
+```
+
+Para el proceso inverso: la deserialización se invoca al método load()
+
+
+```python
+with open('alumno.pickle', 'rb') as f:
+    # Pickle the 'data' dictionary using the highest protocol available.
+    mi_alumno = pickle.load(f)
+```
+
+
+```python
+mi_alumno
+```
+
+
+
+
+    ['Erick', 'Salas Chaverri', 'ing']
 
 
