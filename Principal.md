@@ -65,6 +65,6 @@ Bienvenido a la wiki de PythonClassBook
 
 1. [Introducción a archivos](https://github.com/PythonClassRoom/PythonClassBook/wiki/Introducci%C3%B3n-a-Archivos)
 
-1. (Expresiones regulares)[https://github.com/PythonClassRoom/PythonClassBook/wiki/Expresiones-regulares]
+1. [Expresiones regulares](https://github.com/PythonClassRoom/PythonClassBook/wiki/Expresiones-regulares)
 
      a. [Caso de uso.Expresiones regulares: Corrección de un texto](https://github.com/PythonClassRoom/PythonClassBook/wiki/Regular-expression-use-case:-Correct-a-book-from-web-page.)
