@@ -1,5 +1,5 @@
 
-# Use of regular expresion to correct a text by removing non-alfanumeric characters
+# Use of regular expression to correct a text by removing non-alphanumeric characters
 
 Importing some libs to support regular expressions and to be able to call content from a web page.
 
@@ -14,7 +14,7 @@ import requests
 the_idiot_url = 'https://www.gutenberg.org/files/2638/2638-0.txt'
 ```
 
-A preview of the book looks like the follow:
+A preview of the book looks like the following:
 
 ![title](book.png)
 
@@ -67,7 +67,7 @@ book
 processed_book = preprocess(book)
 ```
 
-The book at ehe end was clean up of non-alfanumeric content
+The book at the end was cleaned up of non-alphanumeric content
 
 
 ```python
