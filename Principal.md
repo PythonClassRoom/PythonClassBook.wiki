@@ -64,3 +64,5 @@ Bienvenido a la wiki de PythonClassBook
     b. [Caso de uso: creación de un bloque de decisión: un switch](https://github.com/PythonClassRoom/PythonClassBook/wiki/Creaci%C3%B3n-de-un-bloque-de-decisiones)
 
 1. [Introducción a archivos](https://github.com/PythonClassRoom/PythonClassBook/wiki/Introducci%C3%B3n-a-Archivos)
+
+1. [Expresiones regulares](https://github.com/PythonClassRoom/PythonClassBook/wiki/Regular-expression-use-case:-Correct-a-book-from-web-page.)
