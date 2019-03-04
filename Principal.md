@@ -70,3 +70,5 @@ Bienvenido a la wiki de PythonClassBook
      a. [Caso de uso.Expresiones regulares: Corrección de un texto](https://github.com/PythonClassRoom/PythonClassBook/wiki/Regular-expression-use-case:-Correct-a-book-from-web-page.)
 
      b. [Tarea 6-A](https://github.com/PythonClassRoom/PythonClassBook/wiki/Tarea-6-A:-Mon%C3%B3logo-de-personas)
+   
+     c.  [Tarea 6-B](https://github.com/PythonClassRoom/PythonClassBook/wiki/Tarea-6---B)
