@@ -1,6 +1,6 @@
 # Tarea 6-A: Monólogo de personas
 Usando el 
-[archivo tipo csv](https://github.com/PythonClassRoom/PythonClassBook/blob/master/tarea%206/us-500/us-500.csv) -el que está en ese enlace- escribir un código en Python que implemente lo siguiente:
+[archivo tipo csv](https://github.com/PythonClassRoom/PythonClassBook/blob/master/tarea%206/us-500/us-500.zip) -el que está en ese enlace- escribir un código en Python que implemente lo siguiente:
 
 Guardar en un único archivo llamado reporte.txt una frase por persona que exprese lo siguiente:
 
