@@ -13,4 +13,4 @@ Consideraciones:
 
 1. Para cada una de las personas que están en el archivo csv.
 1. Por cada reglón del archivo csv, que representa información personal de una colección de individuos.
-1. Re archivo reporte.txt es uno solo, único. Debe contener todos los mensajes de todas las personas.
+1. El archivo reporte.txt es uno solo, único. Debe contener todos los mensajes de todas las personas.
