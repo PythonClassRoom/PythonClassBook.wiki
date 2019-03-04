@@ -2,7 +2,7 @@
 
 Responder las preguntas de manera directa utilizando ejemplos.
 
-1. Cuáles son los las diferencias en la lista y la tupla?
+1. Cuáles son las diferencias en la lista y la tupla?
 
 1. Cómo se puede usar expresiones if else en una sóloa línea, comúnmente llamadas operaraciones ternarias
 
