@@ -72,3 +72,5 @@ Bienvenido a la wiki de PythonClassBook
      b. [Tarea 6-A](https://github.com/PythonClassRoom/PythonClassBook/wiki/Tarea-6-A:-Mon%C3%B3logo-de-personas)
    
      c.  [Tarea 6-B](https://github.com/PythonClassRoom/PythonClassBook/wiki/Tarea-6---B)
+
+1. [Requisitos de proyecto](https://github.com/PythonClassRoom/PythonClassBook/wiki/Requisitos-para-proyecto-Final)
