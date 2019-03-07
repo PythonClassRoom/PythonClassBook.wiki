@@ -8,6 +8,8 @@ Bienvenido a la wiki de PythonClassBook
 
 [Recomendaciones y demas detalles](https://github.com/PythonClassRoom/PythonClassBook/issues)
 
+[Recursos externos](https://github.com/PythonClassRoom/PythonClassBook/wiki/Recursos-Externos-adicionales)
+
 [Buenas prácticas de Programación en Python](https://pythonscouts.cubava.cu/2018/01/09/buenas-practicas-de-programacion-en-python/)
 
 [PEP 8 -- Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/)
