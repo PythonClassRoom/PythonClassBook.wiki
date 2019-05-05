@@ -74,9 +74,13 @@ Contruya un diccionario de funciones matematicas (utilizando funciones lambda) e
 ### Parte 2
 
 Obtenga utilizando el diccionario de funciones:
+
     1. El promedio de la cantidad miles de colones en débito: cuánto tienen en promedio todas las personas.
+
     2. La suma de todas las deudas
+
     3. la multiplicación de todos los crédito entre si
+
 
 ### Parte 3
 
