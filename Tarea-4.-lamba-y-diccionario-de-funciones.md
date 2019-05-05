@@ -61,9 +61,13 @@ b
 ### Parte 1
 
 Contruya un diccionario de funciones matematicas (utilizando funciones lambda) entre todos los números de la lista tales como:
+
 1. Promedio 
+
 2. La suma 
+
 3. La multiplicación
+
 
 ### Parte 2
 
