@@ -64,7 +64,9 @@ Contruya un diccionario de funciones matematicas (utilizando funciones lambda) e
 
 1. Promedio 
 
+
 2. La suma 
+
 
 3. La multiplicación
 
