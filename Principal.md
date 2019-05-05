@@ -39,6 +39,8 @@ Bienvenido a la wiki de PythonClassBook
 
     b.  [Tarea 3 Listas](https://github.com/PythonClassRoom/PythonClassBook/wiki/Tarea-3-Listas)
 
+    c. [Tarea 4 lambda y diccionarios](https://github.com/PythonClassRoom/PythonClassBook/wiki/Tarea-4.-lamba-y-diccionario-de-funciones)
+
 3. [Control de flujo](https://github.com/PythonClassRoom/PythonClassBook/wiki/Control-de-flujo)
 1. [Programación orientado a objetos](https://github.com/PythonClassRoom/PythonClassBook/wiki/Programaci%C3%B3n-orientada-a-objectos)
 
