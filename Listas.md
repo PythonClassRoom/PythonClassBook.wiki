@@ -7,12 +7,18 @@ my_empty_list = []
 print('empty list: {}, type: {}'.format(my_empty_list, type(my_empty_list)))
 ```
 
+    empty list: [], type: <class 'list'>
+    
+
 
 ```python
 list_of_ints = [1, 2, 6, 7]
 list_of_misc = [0.2, 5, 'Python', 'is', 'still fun', '!']
 print('lengths: {} and {}'.format(len(list_of_ints), len(list_of_misc)))
 ```
+
+    lengths: 4 and 6
+    
 
 ## Accessing values
 
@@ -23,12 +29,20 @@ print(my_list[0])
 print(my_list[3])
 ```
 
+    Python
+    cool
+    
+
 
 ```python
 coordinates = [[12.0, 13.3], [0.6, 18.0], [88.0, 1.1]]  # two dimensional
 print('first coordinate: {}'.format(coordinates[0]))
 print('second element of first coordinate: {}'.format(coordinates[0][1]))
 ```
+
+    first coordinate: [12.0, 13.3]
+    second element of first coordinate: 13.3
+    
 
 ## Updating values
 
@@ -43,6 +57,10 @@ del my_list[0]
 print(my_list)
 ```
 
+    [99, 1, 2, 3, 4, 5]
+    [1, 2, 3, 4, 5]
+    
+
 ## Checking if certain value is present in list
 
 
@@ -52,11 +70,17 @@ if 'Python' in languages:
     print('Python is there!')
 ```
 
+    Python is there!
+    
+
 
 ```python
 if 6 not in [1, 2, 3, 7]:
     print('number 6 is not present')
 ```
+
+    number 6 is not present
+    
 
 ## List are mutable
 
@@ -67,6 +91,9 @@ modified = original
 modified[0] = 99
 print('original: {}, modified: {}'.format(original, modified))
 ```
+
+    original: [99, 2, 3], modified: [99, 2, 3]
+    
 
 You can get around this by creating new `list`:
 
@@ -80,6 +107,9 @@ modified[0] = 99
 print('original: {}, modified: {}'.format(original, modified))
 ```
 
+    original: [1, 2, 3], modified: [99, 2, 3]
+    
+
 ## `list.append()`
 
 
@@ -88,6 +118,9 @@ my_list = [1]
 my_list.append('ham')
 print(my_list)
 ```
+
+    [1, 'ham']
+    
 
 ## `list.remove()`
 
@@ -103,6 +136,10 @@ if 'Java' in my_list:
 else:
     print('Java is not part of this story.')
 ```
+
+    ['Python', 'is', 'fun']
+    Java is not part of this story.
+    
 
 ## `list.sort()`
 
@@ -120,6 +157,11 @@ words.sort()
 print('words: {}'.format(words))
 ```
 
+    numbers: [1, 5, 6, 8, 10]
+    numbers reversed: [10, 8, 6, 5, 1]
+    words: ['a', 'is', 'list', 'of', 'this', 'words']
+    
+
 ## `sorted(list)`
 While `list.sort()` sorts the list in-place, `sorted(list)` returns a new list and leaves the original untouched:
 
@@ -130,6 +172,9 @@ sorted_numbers = sorted(numbers)
 print('numbers: {}, sorted: {}'.format(numbers, sorted_numbers))
 ```
 
+    numbers: [8, 1, 6, 5, 10], sorted: [1, 5, 6, 8, 10]
+    
+
 ## `list.extend()`
 
 
@@ -139,6 +184,9 @@ second_list = ['potatoes',1 ,3]
 first_list.extend(second_list)
 print('first: {}, second: {}'.format(first_list, second_list))
 ```
+
+    first: ['beef', 'ham', 'potatoes', 1, 3], second: ['potatoes', 1, 3]
+    
 
 Alternatively you can also extend lists by summing them:
 
@@ -154,6 +202,10 @@ summed = first + second
 print('summed: {}'.format(summed))
 ```
 
+    first: [1, 2, 3, 4, 5]
+    summed: [1, 2, 3, 4, 5, 4, 5]
+    
+
 ## `list.reverse()`
 
 
@@ -162,3 +214,6 @@ my_list = ['a', 'b', 'ham']
 my_list.reverse()
 print(my_list)
 ```
+
+    ['ham', 'b', 'a']
+    
