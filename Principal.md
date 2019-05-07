@@ -41,6 +41,8 @@ Bienvenido a la wiki de PythonClassBook
 
     c. [Tarea 4 lambda y diccionarios](https://github.com/PythonClassRoom/PythonClassBook/wiki/Tarea-4.-lamba-y-diccionario-de-funciones)
 
+1. [Condicionales](https://github.com/PythonClassRoom/PythonClassBook/wiki/Conditionals)
+
 3. [Control de flujo](https://github.com/PythonClassRoom/PythonClassBook/wiki/Control-de-flujo)
 1. [Programación orientado a objetos](https://github.com/PythonClassRoom/PythonClassBook/wiki/Programaci%C3%B3n-orientada-a-objectos)
 
