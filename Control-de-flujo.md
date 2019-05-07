@@ -53,6 +53,8 @@ Comparación de números:
 	for i in words:
 		print(i)
 
+[For loops más detalles](https://github.com/PythonClassRoom/PythonClassBook/wiki/For-loops)
+
 ### Ciclo for contra una tupla
 
 	animals = ( 'bear', 'bunny', 'dog', 'cat', 'velociraptor' )
