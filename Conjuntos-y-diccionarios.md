@@ -413,7 +413,7 @@ print(vowels)
     
 
 
-# [Dictionaries](https://docs.python.org/3/library/stdtypes.html#dict) 
+# [Dictionaries retake](https://docs.python.org/3/library/stdtypes.html#dict) 
 Collections of `key`-`value` pairs. 
 
 
