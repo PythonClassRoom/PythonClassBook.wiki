@@ -33,7 +33,7 @@ Bienvenido a la wiki de PythonClassBook
 1. [Slicing](https://github.com/PythonClassRoom/PythonClassBook/wiki/Acceso-a-fragmentos-de-elementos:-slicing)
 
    a. [Tarea 1](https://github.com/PythonClassRoom/PythonClassBook/wiki/Tarea-1)
-2. [Estructuras y Tipos de datos básicos](https://github.com/PythonClassRoom/PythonClassBook/wiki/Estructuras-y-Tipos-de-datos-b%C3%A1sicos)
+1. [Estructuras y Tipos de datos básicos](https://github.com/PythonClassRoom/PythonClassBook/wiki/Estructuras-y-Tipos-de-datos-b%C3%A1sicos)
 
     a.  [Tarea 2](https://github.com/PythonClassRoom/PythonClassBook/wiki/Tarea_2)
 
@@ -43,11 +43,13 @@ Bienvenido a la wiki de PythonClassBook
 
 1. [Condicionales](https://github.com/PythonClassRoom/PythonClassBook/wiki/Conditionals)
 
-3. [Control de flujo](https://github.com/PythonClassRoom/PythonClassBook/wiki/Control-de-flujo)
+1. [Control de flujo](https://github.com/PythonClassRoom/PythonClassBook/wiki/Control-de-flujo)
+
 1. [Programación orientado a objetos](https://github.com/PythonClassRoom/PythonClassBook/wiki/Programaci%C3%B3n-orientada-a-objectos)
 
-[Tarea 5. Orientación a objetos](https://github.com/PythonClassRoom/PythonClassBook/wiki/Tarea-5.-Programaci%C3%B3n-orientado-a-Objetos:-Nieto-y-abuelos)
-    a. [Creación de instancias](https://github.com/PythonClassRoom/PythonClassBook/wiki/Creaci%C3%B3n-de-una-instancia)
+   a. [Tarea 5. Orientación a objetos](https://github.com/PythonClassRoom/PythonClassBook/wiki/Tarea-5.-Programaci%C3%B3n-orientado-a-Objetos:-Nieto-y-abuelos)
+
+1. [Creación de instancias](https://github.com/PythonClassRoom/PythonClassBook/wiki/Creaci%C3%B3n-de-una-instancia)
 
     b. [Tarea 3 Calculadora](https://github.com/PythonClassRoom/PythonClassBook/wiki/Tarea-3-Calculadora)
 
