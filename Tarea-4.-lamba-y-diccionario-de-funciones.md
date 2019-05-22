@@ -85,3 +85,5 @@ Obtenga utilizando el diccionario de funciones:
 ### Parte 3
 
 Actualice (en la tabla general)los valores de los créditos aplicando un impuesto del 20% (esto es multiplicar por 1.2) a toda la fila de créditos usando el diccionario de funciones.
+
+[solución](https://github.com/PythonClassRoom/PythonClassBook/wiki/solucion-tarea-4.-lambdas-y-funciones)
