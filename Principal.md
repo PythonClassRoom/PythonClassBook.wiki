@@ -82,4 +82,6 @@ Bienvenido a la wiki de PythonClassBook
    
      c.  [Tarea 6-B](https://github.com/PythonClassRoom/PythonClassBook/wiki/Tarea-6---B)
 
+1. [Intro a Jupyter Notebook](https://github.com/PythonClassRoom/PythonClassBook/wiki/Jupyter-notebook-intro)
+
 1. [Requisitos de proyecto](https://github.com/PythonClassRoom/PythonClassBook/wiki/Requisitos-para-proyecto-Final)
