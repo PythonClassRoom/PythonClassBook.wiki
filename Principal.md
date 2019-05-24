@@ -84,4 +84,6 @@ Bienvenido a la wiki de PythonClassBook
 
 1. [Intro a Jupyter Notebook](https://github.com/PythonClassRoom/PythonClassBook/wiki/Jupyter-notebook-intro)
 
+1. [Numpy](https://github.com/PythonClassRoom/PythonClassBook/wiki/Numpy)
+
 1. [Requisitos de proyecto](https://github.com/PythonClassRoom/PythonClassBook/wiki/Requisitos-para-proyecto-Final)
