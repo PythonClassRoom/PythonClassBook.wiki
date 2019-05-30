@@ -86,4 +86,6 @@ Bienvenido a la wiki de PythonClassBook
 
 1. [Numpy](https://github.com/PythonClassRoom/PythonClassBook/wiki/Numpy)
 
+1. [Creación de Dataframes](https://github.com/PythonClassRoom/PythonClassBook/wiki/Creaci%C3%B3n-de-dataframes)
+
 1. [Requisitos de proyecto](https://github.com/PythonClassRoom/PythonClassBook/wiki/Requisitos-para-proyecto-Final)
